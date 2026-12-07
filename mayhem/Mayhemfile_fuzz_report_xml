@@ -1,0 +1,11 @@
+project: savantenvs/googletest
+target: fuzz_report_xml
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_report_xml/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_report_xml
+    libfuzzer: true
+    timeout: 5
